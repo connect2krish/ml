@@ -1,4 +1,5 @@
 from hiring_classification.hiring import can_hire
+from model.movie_recommendation import MovieRecommendation
 from spam_classification.spam_check import spam_check
 
 def run_spam_check():
@@ -26,5 +27,13 @@ def run_hiring_decisions():
     can_hire(feature1, False)
     can_hire(feature2, False)
 
+def run_movie_recommendations():
+    """
+    :return: -> List of recommended movies
+    """
+    MovieRecommendation().get_recommended_movies()
+
+
 run_spam_check()
 run_hiring_decisions()
+run_movie_recommendations()
