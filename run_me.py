@@ -34,6 +34,6 @@ def run_movie_recommendations():
     MovieRecommendation().get_recommended_movies()
 
 
-# run_spam_check()
-# run_hiring_decisions()
+run_spam_check()
+run_hiring_decisions()
 run_movie_recommendations()
