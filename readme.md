@@ -24,3 +24,5 @@ The DecisionTree can take only numbers. Hence, Y/N and BS,MS and PhD must be con
 
 3. **Movie recommendations** - Data given are two csv files. A list of movies and ratings given by users for each movie. Based on the given ratings, what movie could be suggested to the user.
 These are Item based collaborative filtering.
+4. **Movie Rating Prediction (KNN)** -  We will predict the rating of a movie bu looking at 10 movies that are closest to it in terms of genres and popularity.
+5. 
